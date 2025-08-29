@@ -2,28 +2,25 @@ body {
     background-image: url(https://images.unsplash.com/photo-1688310328604-89c221130049?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTE2fHxwaW5rJTIwYmFja2dyb3VuZHxlbnwwfHwwfHx8MA%3D%3D);
 }
 h2 {
-    color: white;
-    font-size: 20px;
+    color: powderblue;
+    font-size: 30px;
     font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
     font-weight: bold;
     text-align: center;
 }
 h1 {
-    color: hotpink;
-    font-size: 30px;
+    color: gold;
+    font-size: 40px;
     font-weight: bold;
     text-align: center;
-}
-p {
-    text-align: center;
-    color: white;
 }
 ul {
 display: flex;
 flex-direction: column;
 justify-content: center;
 align-items: center;
-color: white;    
+color: white; 
+font-size: 20px; 
 }
 .container {
     display: flex;
@@ -32,12 +29,44 @@ color: white;
     justify-content: center;
     height: 100vh;
 }
-.box {
-    width: 200px;
-    height: 100px;
-    background-color: #fff;
+.price {
+    float: right;
+    font-weight: bold;
+    color: gold;
+}
+li {
+    margin-bottom: 15px;
+    padding: 10px 0;
+}
+.main-course {    padding: 10px;
+    border: 2px solid gold;
+    border-radius: 8px;
+    margin: 20px;
+
+}
+.appetizer {
+    padding: 5px;
+    border: 2px solid gold;
+    border-radius: 8px;
     margin: 10px;
-    text-align: center;
-    line-height: 100px;
+}
+.dessert {
+    padding: 5px;
+    border: 2px solid gold;
+    border-radius: 8px;
+    margin: 10px;
+}
+.chill-and-drink {
+    padding: 5px;
+    border: 2px solid gold;
+    border-radius: 8px;
+    margin: 10px;
+}
+#restaurant-name {
+    padding: 2px;
+    border: 2px solid gold;
+    border-radius: 8px;
+    margin: 10px;
+    
 }
 
